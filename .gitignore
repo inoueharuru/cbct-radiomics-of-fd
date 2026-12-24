@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+private_inputs/
+outputs/
+paths.local.json
+*.xlsx
+*.xls
+*.dcm
+*.nii
+*.nii.gz
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.npz
+.DS_Store
